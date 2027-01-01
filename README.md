@@ -1,6 +1,6 @@
 # TiebaManager（贴吧管理器）Python 版
 
-百度贴吧吧务自动扫描与违规处理工具的 Python 桌面重写版。详细功能说明见 [`TiebaManager/README.md`](TiebaManager/README.md)。
+百度贴吧吧务自动扫描与违规处理工具的 Python 桌面重写版。基于原项目[TiebaManager](https://github.com/dog194/TiebaManager)。详细功能说明见 [`TiebaManager/README.md`](TiebaManager/README.md)。
 
 ![alt text](main-interface.png)
 
