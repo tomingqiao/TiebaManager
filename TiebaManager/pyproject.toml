@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tieba-manager"
+version = "1.0.0"
+description = "PySide6 desktop rewrite of TiebaManager (贴吧管理器)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-2.0-or-later" }
+authors = [{ name = "TiebaManager contributors" }]
+keywords = ["tieba", "baidu", "forum", "moderation", "PySide6"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Desktop Environment",
+]
+dependencies = [
+    "PySide6>=6.6",
+    "aiotieba>=4.9.0",
+    "opencv-contrib-python>=4.8",
+    "numpy>=1.24",
+    "lxml>=5.0",
+    "pillow>=10.0",
+    "httpx>=0.27",
+    "qasync>=0.27",
+    "protobuf>=4.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyinstaller>=6.0"]
+
+[project.scripts]
+tieba-manager = "tieba_manager.app:main"
+
+[project.gui-scripts]
+tieba-manager-gui = "tieba_manager.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tieba_manager*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

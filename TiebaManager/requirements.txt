@@ -1,0 +1,14 @@
+# Runtime dependencies for the PySide6 TiebaManager rewrite.
+# Versions below are the ones the port was developed and tested against.
+PySide6>=6.6
+aiotieba>=4.9.0
+opencv-contrib-python>=4.8
+numpy>=1.24
+lxml>=5.0
+pillow>=10.0
+httpx>=0.27
+qasync>=0.27
+protobuf>=4.24
+
+# Development / tests
+pytest>=8.0
