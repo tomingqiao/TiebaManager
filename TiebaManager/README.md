@@ -1,6 +1,6 @@
 # 贴吧管理器 Python 版
 
-[TiebaManager](https://github.com/xfgryujk/TiebaManager) 的 Python 桌面重写版，使用 PySide6 构建原生桌面界面，保持原 C++/MFC 版本的界面流程、XML 配置格式与核心行为，用于百度贴吧吧务的自动扫描与违规处理。
+[TiebaManager](https://github.com/dog194/TiebaManager) 的 Python 桌面重写版，使用 PySide6 构建原生桌面界面，保持原 C++/MFC 版本的界面流程、XML 配置格式与核心行为，用于百度贴吧吧务的自动扫描与违规处理。
 
 版本号：`1.0.0`。本项目为 GPLv2+ 衍生物，遵循仓库根目录的 `LICENSE.txt`。
 
